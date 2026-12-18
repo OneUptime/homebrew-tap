@@ -13,25 +13,25 @@ cask "oneuptime-infrastructure-agent" do
     end
   end
 
-  version "18.7.3"
+  version "18.7.4"
 
   on_macos do
     on_arm do
-      sha256 "9051ec18d4510512ab3dabea79259aebbb503e6f5e07baf617bf0ec9806b2689"
+      sha256 "50038187833fbfda14817c080d618318086539706e2412ffb23309f170c6da03"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d73e3c9e8ad1c81e0a00ae1f3b06f739d29120d4c494f248930ebb95269160bc"
+      sha256 "bc6a4ad61a301bd055ef85c79f1530e3e8280eff5ed5b9e85e9482df31de8d7b"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b3ad404b81c0abe3cd54870f0ec82caa5ccdb762ea2cf3f10271282513071b7e"
+      sha256 "81e488fbf2075544f69a3bf17f4b9674441aa1d150f7402bf3fcbde63f41568f"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3dc804bebad10c01ad6dd47882c40b092409d9019de37ec485499e44e3d2e70a"
+      sha256 "9a1b461a94238b3c93be49ef51d44fd680a734a546f1e1c6a2d1c690455495fc"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_linux_amd64.tar.gz"
     end
   end
