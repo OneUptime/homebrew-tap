@@ -3,7 +3,7 @@ cask "oneuptime-infrastructure-agent" do
   name "oneuptime-infrastructure-agent"
   desc "Agent that sends a server's metrics to a OneUptime Server / VM monitor"
   homepage "https://oneuptime.com/docs/monitor/server-monitor"
-  version "19.0.0"
+  version "19.1.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -13,11 +13,11 @@ cask "oneuptime-infrastructure-agent" do
 
   on_macos do
     on_intel do
-      sha256 "8d767fd23f089e9301dd44fdc32f7fcba45999e87045a24d52e3bb3910b6180b"
+      sha256 "076de0d76db1558e7041907a9b646e40dc14a7d36e7b2e86a9940ec4978f3cc3"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "9343c30df1a1078b03406e4232b18baf04bc122b53e288f5c2ea1fed7e9398a6"
+      sha256 "d66452a73b39dd27a4cb46f0eba969315f2a8dbb0de342ca09e89827c0702f11"
       url "https://github.com/OneUptime/oneuptime/releases/download/#{version}/oneuptime-infrastructure-agent_darwin_arm64.tar.gz"
     end
   end
